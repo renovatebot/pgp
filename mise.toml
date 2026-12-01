@@ -2,7 +2,7 @@
 dotnet = "10.0.401"
 jactionlint = "2.7.0"
 java = "temurin-17.0.21+100000002"
-node = "24.22.3"
+node = "24.23.0"
 pnpm = "10.34.9"
 shellcheck = "0.11.0"
 zizmor = "1.33.1"
