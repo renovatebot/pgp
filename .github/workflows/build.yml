@@ -74,7 +74,7 @@ jobs:
 
       - name: shellcheck
         if: ${{ github.event_name != 'merge_group' }}
-        uses: reviewdog/action-shellcheck@v1.35.1
+        uses: reviewdog/action-shellcheck@v1.36.0
         with:
           fail_level: any
           reporter: github-pr-annotations
