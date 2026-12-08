@@ -33,7 +33,7 @@ jobs:
 
     steps:
       - name: ⚙️ Setup
-        uses: containerbase/internal-tools/setup@v5.5.6
+        uses: containerbase/internal-tools/setup@v5.5.7
         with:
           save-cache: true
 
@@ -51,7 +51,7 @@ jobs:
 
     steps:
       - name: ⚙️ Setup
-        uses: containerbase/internal-tools/setup@v5.5.6
+        uses: containerbase/internal-tools/setup@v5.5.7
 
       - name: lint
         run: |
@@ -96,7 +96,7 @@ jobs:
 
     steps:
       - name: ⚙️ Setup
-        uses: containerbase/internal-tools/setup@v5.5.6
+        uses: containerbase/internal-tools/setup@v5.5.7
 
       - name: 📥 Setup Java
         uses: actions/setup-java@v6.3.0
@@ -147,7 +147,7 @@ jobs:
 
     steps:
       - name: ⚙️ Setup
-        uses: containerbase/internal-tools/setup@v5.5.6
+        uses: containerbase/internal-tools/setup@v5.5.7
         with:
           node-version: ${{ matrix.node-version }}
 
@@ -181,7 +181,7 @@ jobs:
 
     steps:
       - name: ⚙️ Setup
-        uses: containerbase/internal-tools/setup@v5.5.6
+        uses: containerbase/internal-tools/setup@v5.5.7
 
       - name: fetch dist
         uses: actions/download-artifact@v8.0.2
@@ -218,7 +218,7 @@ jobs:
           filter: blob:none # we don't need all blobs
 
       - name: ⚙️ Setup
-        uses: containerbase/internal-tools/setup@v5.5.6
+        uses: containerbase/internal-tools/setup@v5.5.7
         with:
           checkout: false
 
