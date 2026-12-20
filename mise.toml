@@ -1,6 +1,6 @@
 [tools]
 dotnet = "10.0.401"
-jactionlint = "2.7.1"
+jactionlint = "2.7.2"
 java = "temurin-17.0.21+100000002"
 node = "24.24.0"
 pnpm = "10.34.9"
